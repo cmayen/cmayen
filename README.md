@@ -18,6 +18,7 @@ With  experience spanning **Linux infrastructure, solar systems, embedded hardwa
 
 ### 🧠 Currently Exploring
 
+- WebGL2 and 3D rendering from scratch
 - Smarter DevOps workflows with AI assistance
 - Lightweight observability in home and edge clusters
 - Integrating robotics control with GitOps-style deployments
@@ -37,7 +38,7 @@ With  experience spanning **Linux infrastructure, solar systems, embedded hardwa
 
 > “If it runs on code, circuits, or caffeine… I’ve probably worked on it.”
 
-When I’m not tuning a cluster or wiring up a sensor, I’m likely designing new automation concepts, creating content at **[ClusterShed](https://github.com/clustershed)**, or exploring robotics hardware.
+When I’m not tuning a cluster or wiring up a sensor, I’m likely designing new automation concepts, creating content at **[ClusterShed](https://github.com/clustershed)**, exploring robotics hardware or playing with game engines.
 
 ---
 
